@@ -1,0 +1,12 @@
+/****** SSMS’ten SelectTopNRows komutu için betik  ******/
+SELECT TOP (1000) [MusteriID]
+      ,[AdSoyad]
+      ,[Email]
+      ,[Telefon]
+      ,[TCKimlikNo]
+      ,[KrediKartNo]
+      ,[Bakiye]
+      ,[KayitTarihi]
+      ,[SifreliTCKimlik]
+      ,[SifreliKrediKart]
+  FROM [Proje3_GuvenlikDB].[dbo].[Musteriler]

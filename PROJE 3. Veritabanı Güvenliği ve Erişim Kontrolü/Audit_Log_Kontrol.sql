@@ -1,0 +1,3 @@
+SELECT TOP 20 *
+FROM GuvenlikLoglari
+ORDER BY LogID DESC;
